@@ -1,0 +1,158 @@
+/* FINORA - Design Foundation */
+
+/* 1. Brand colors */
+:root {
+    --bg-primary: #0B1120;
+    --bg-secondary: #121C2F;
+    --bg-card: #182438;
+
+    --text-primary: #F1F5F9;
+    --text-muted: #94A3B8;
+
+    --accent: #36D6A0;
+    --border: #26364B;
+}
+
+/* 2. Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: Arial, sans-serif;
+}
+/* 3. Main application layout */
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* 4. Sidebar */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background-color: var(--bg-secondary);
+    border-right: 1px solid var(--border);
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    color: var(--accent);
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+/* 5. Sidebar navigation */
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.2s ease;
+}
+
+.sidebar nav a:hover {
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+}
+
+/* 6. Main dashboard area */
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+}
+
+/* 7. Dashboard header */
+
+.topbar {
+    margin-bottom: 35px;
+}
+
+.topbar h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.topbar p {
+    color: var(--text-muted);
+}
+/* 8. KPI Dashboard Cards */
+
+.dashboard-content {
+    margin-top: 35px;
+}
+
+.dashboard-content h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.dashboard-content > p {
+    color: var(--text-muted);
+    margin-bottom: 30px;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.kpi-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: 0.2s ease;
+}
+
+.kpi-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-3px);
+}
+
+.kpi-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.kpi-card h3 {
+    font-size: 26px;
+    margin: 0;
+    font-weight: 600;
+}
+/* 9. FINORA Typography System */
+
+/* Default font for the application */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Brand and primary headings */
+.sidebar h2,
+.topbar h1,
+.dashboard-content h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+}
+
+/* Financial figures */
+.metric-value {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+}

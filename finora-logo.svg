@@ -1,0 +1,35 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" role="img" aria-labelledby="title">
+  <title id="title">finora logo</title>
+
+  <!-- Rounded emerald outline -->
+  <rect
+    x="5" y="5"
+    width="590" height="170"
+    rx="48"
+    fill="none"
+    stroke="#10E7A7"
+    stroke-width="6"
+  />
+
+  <!-- Abstract F symbol -->
+  <path
+    d="M65 57 Q70 42 88 42 H145 Q150 42 146 50 L135 68 Q131 75 120 75 H65 Q59 75 65 57Z"
+    fill="#10E7A7"
+  />
+  <path
+    d="M55 111 Q60 96 78 96 H105 Q110 96 106 104 L95 122 Q91 129 80 129 H55 Q49 129 55 111Z"
+    fill="#10E7A7"
+  />
+
+  <!-- FINORA wordmark -->
+  <text
+    x="175"
+    y="119"
+    fill="#F1F5F9"
+    font-family="Space Grotesk, Arial, sans-serif"
+    font-size="88"
+    font-weight="600"
+    letter-spacing="-4"
+  >finora</text>
+</svg>
