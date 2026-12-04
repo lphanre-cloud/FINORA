@@ -36,15 +36,23 @@ FINORA aims to bring financial visibility, cash flow analysis, and predictive in
 
 ## Technology Stack
 
+### Currently Implemented
+
 | Technology | Purpose |
 |---|---|
 | HTML | Application structure |
 | CSS | Styling and responsive layouts |
+| Git & GitHub | Version control and project management |
+
+### Planned Technologies
+
+| Technology | Purpose |
+|---|---|
 | JavaScript | Application logic and interactivity |
-| Python | Data analysis and forecasting |
+| Python | Data analysis and financial forecasting |
 | SQL | Data querying and analysis |
 | PostgreSQL | Relational database management |
-| Git & GitHub | Version control and collaboration |
+
 ---
 ## Dashboard Preview
 
